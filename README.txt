@@ -16,3 +16,4 @@ This demo also includes an image with changes on a branch for examination of ima
 
 Contribución del Estudiante
 Este cambio fue añadido por Jose Luis Perrino como parte del ejercicio de Pull Request.
+Nuevo cambio añadido por Jose Luis Perrino como parte del ejercicio de Pull Request en la interfaz gráfica del VSC.
